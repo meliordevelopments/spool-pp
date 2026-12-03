@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spool — Privacy Policy</title>
+<meta name="description" content="Privacy policy for Spool, an offline audiobook player for Android.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F2F2F7; --surface: #FFFFFF; --label: #000000; --secondary: rgba(60,60,67,.6);
+  --separator: rgba(60,60,67,.22); --tint: #007AFF; --quote: #E08600;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1C1C1E; --surface: #2C2C2E; --label: #FFFFFF; --secondary: rgba(235,235,245,.6);
+    --separator: rgba(84,84,88,.65); --tint: #0A84FF; --quote: #FF9F0A;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1C1C1E; --surface: #2C2C2E; --label: #FFFFFF; --secondary: rgba(235,235,245,.6);
+  --separator: rgba(84,84,88,.65); --tint: #0A84FF; --quote: #FF9F0A;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--label);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.0625rem; line-height: 1.65;
+  padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
+}
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+h1 { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: clamp(2.2rem, 7vw, 2.9rem); line-height: 1.1; margin: 0 0 .3rem; }
+.meta { color: var(--secondary); margin: 0 0 2rem; font-size: .95rem; }
+h2 { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 1.45rem; margin: 2.4rem 0 .5rem; }
+h3 { font-size: 1.02rem; font-weight: 600; margin: 1.2rem 0 .4rem; }
+p { margin: 0 0 1rem; }
+ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+li { margin-bottom: .5rem; }
+.summary { background: var(--surface); border-radius: 12px; border-left: 4px solid var(--quote); padding: 1.1rem 1.2rem .3rem; }
+.summary p { font-family: "Newsreader", Georgia, serif; font-size: 1.15rem; }
+a { color: var(--tint); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--tint); outline-offset: 2px; }
+strong { font-weight: 600; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--separator); color: var(--secondary); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Spool Privacy Policy</h1>
+<p class="meta">Last updated 3 December 2026</p>
+
+<div class="summary">
+<p><strong>In short:</strong> Spool plays audiobooks that are already on your phone. It has no internet access at all, so it cannot send anything anywhere. There are no accounts, no servers of ours, no ads and no analytics. We never receive or see your audiobooks, your listening or anything else about you.</p>
+</div>
+
+<p>This policy explains how the Spool app for Android ("the app") handles information.</p>
+
+<h2>What the app stores, and where</h2>
+<p>To work, Spool keeps a small amount of information in private storage on your device that only Spool can read: the folder or files you choose, each book's title, author, cover art and length (read from the audio files themselves), your listening position, playback speed, bookmarks, sleep timer and app settings. Nothing is sent anywhere, and we do not run any server that stores or can access your data.</p>
+
+<h2>Your audio files</h2>
+<p>Spool opens only the folders and files you pick through Android's own file picker, and only to play them and read their tags and cover art. It does not copy, upload or share them, and it cannot see anything you have not chosen.</p>
+
+<h2>No internet</h2>
+<p>The app does not request the Android internet permission, so it has no way to make network connections. There are no third-party SDKs for analytics, advertising, tracking or crash reporting.</p>
+
+<h2>Background playback, notification and widget</h2>
+<p>So that audio keeps playing with the screen off, Spool runs a media playback service and shows a playback notification with controls, including on your lock screen unless your phone's settings hide it. The optional home-screen widget shows your current book and progress; anyone who can see your home screen can see it. Both read only from information already on your device and send nothing anywhere.</p>
+
+<h2>What we don't do</h2>
+<ul>
+<li>No account or sign-in.</li>
+<li>No analytics, advertising, tracking or crash-reporting services.</li>
+<li>No selling, renting or sharing of your information with anyone.</li>
+<li>No collection of your location, contacts, camera, microphone or device identifiers.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+<li><strong>Media playback service, foreground service and wake lock</strong>: to keep audio playing in the background and with the screen off.</li>
+<li>Spool does <strong>not</strong> have the internet permission, and asks for no access to your storage beyond what you pick in the file picker.</li>
+</ul>
+
+<h2>Keeping and deleting your data</h2>
+<p>Your data stays on your device until you delete it. Uninstalling Spool, or clearing its storage in Android settings, removes everything it has stored. Your audio files are yours and are never touched by this. We hold none of your data, so there is nothing to delete on our side.</p>
+
+<h2>Android device backup</h2>
+<p>Like most apps, Spool does not opt out of Android's own device backup. If device backup is on, Android may copy the app's saved information (such as your listening positions and bookmarks) to your Google account along with your other app data, under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and your phone's backup settings. Spool has no part in that and cannot read it.</p>
+
+<h2>Children</h2>
+<p>Spool is not directed at children and does not collect personal data from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, for example because a new feature connects to a new service, the "Last updated" date above will change, and material changes will be noted in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, email <a href="mailto:meliordevelopments@gmail.com">meliordevelopments@gmail.com</a>.</p>
+
+<footer>Spool for Android · © 2026 Emil Joseph Edakatt</footer>
+</main>
+</body>
+</html>
